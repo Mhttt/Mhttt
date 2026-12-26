@@ -1,7 +1,7 @@
 ### Hi there, I'm Michael 👋
 👨‍💻 Software Developer who loves to work with both frontend and backend \
 💁 27 years old \
-👷 Co-Developer of TrustMarket: https://trustmarket.dk/
+👷 Co-Developer of TrustMarket: https://trustmarket.dk/ and https://chefy.dk
 
 
 <!--
